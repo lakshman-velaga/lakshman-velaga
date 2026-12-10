@@ -1,8 +1,10 @@
 # Hi, I'm Lakshman 👋
 
-**Aspiring Full Stack Developer** | CSE Graduate | Learning the MERN stack
+**Frontend Developer · React · JavaScript** | Computer Engineering graduate
 
-I work in operations at CarTrade Tech and I am building my skills in web development. I learn by building projects and putting them online.
+I work in operations at CarTrade Tech and build React applications that I deploy and share.
+
+[Portfolio](https://lakshman-portfolio-black.vercel.app/)
 
 ## 🛠️ Tech Stack
 
@@ -17,7 +19,6 @@ I work in operations at CarTrade Tech and I am building my skills in web develop
 Node.js · Express · MongoDB · JavaScript fundamentals
 
 ## 🚀 Projects
--## 🚀 Projects
 - [KFC Landing Page](https://kfc-landing-page-swart.vercel.app/) – responsive landing page built with React and Vite ([code](https://github.com/lakshman-velaga/kfc-landing-page))
 - [Movie Explorer](https://movie-explorer-silk-five.vercel.app) – movie browsing app built with React ([code](https://github.com/lakshman-velaga/movie-explorer))
 - [Recipe Finder](https://recipe-finder-six-ebon.vercel.app) – recipe search app built with React and Vite using TheMealDB API ([code](https://github.com/lakshman-velaga/recipe-finder))
